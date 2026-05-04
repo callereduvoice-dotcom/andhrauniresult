@@ -11,7 +11,7 @@ serve(async (req) => {
   }
 
   try {
-const supabaseUrl = "https://sbpwgzxbzdherkhzxbmd.supabase.co";
+const supabaseUrl = "https://hrezhxgfgyscjnovhwfa.supabase.co";
     const supabaseKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
     
     const challengeToken = crypto.randomUUID();
